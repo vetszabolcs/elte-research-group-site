@@ -253,8 +253,9 @@ main .btn:not(.ghost):not(.secondary):hover, main .btn:not(.ghost):not(.secondar
 }
 
 /* Research lists */
-.research-list .research-item { display:flex; gap: 1rem; align-items:flex-start; padding: 1rem; border-bottom: 1px dashed var(--border); }
+.research-list .research-item { display:flex; gap: 1rem; align-items: baseline; padding: 1rem; border-bottom: 1px dashed var(--border); }
 .research-list .research-item:last-child { border-bottom: none; }
+.research-list .card-title { margin: 0; }
 .research-list .badge {
   flex: 0 0 auto; padding: 0.35rem 0.6rem; border-radius: 999px; font-size: 0.8rem;
   background: rgba(157,123,255,0.15); border: 1px solid rgba(157,123,255,0.35);
